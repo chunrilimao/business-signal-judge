@@ -1,4 +1,4 @@
-import Link from "next/link";
+
 import { SingleArticleTester } from "./components/single-article-tester";
 import { SiteHeader } from "./components/site-header";
 
@@ -22,7 +22,7 @@ export default function Home() {
           <p className="hero-description">通过五个独立判断阶段，将公开行业新闻自动筛选为进入日报、暂不进入和过滤三类商业信号。</p>
           <div className="hero-actions">
             <a className="primary-cta" href="#demo">Try Demo <span>→</span></a>
-            <Link className="secondary-cta" href="/evaluation">View Evaluation</Link>
+            <a className="secondary-cta" href="/evaluation">View Evaluation</a>
           </div>
         </div>
         <aside className="decision-preview" aria-label="Decision states">
@@ -56,7 +56,7 @@ export default function Home() {
         <div className="metric-compact"><strong>90.0%</strong><span>Core Precision</span></div>
         <div className="metric-compact"><strong>72.0%</strong><span>Core Recall</span></div>
         <div className="metric-compact"><strong>80.0%</strong><span>Core F1</span></div>
-        <Link href="/evaluation">Read the protocol →</Link>
+        <a href="/evaluation">Read the protocol →</a>
       </section>
 
       <footer className="release-footer"><span>Demo Release v1</span><span>Public news only · Chinese & English input</span></footer>
